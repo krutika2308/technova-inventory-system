@@ -79,11 +79,11 @@ The system replaces manual spreadsheet management with a dynamic and automated s
 npm install -g json-server
 
 ### Start Backend
-
+npx json-server db.json
 json-server --watch db.json --port 3000
 
 ### Open Project
-Run index.html using Live Server
+Run TechNova.html using Live Server
 
 ---
 
