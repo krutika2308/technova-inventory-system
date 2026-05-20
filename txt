@@ -1,0 +1,124 @@
+Haan bilkul 👍
+Pagination use karna bahut achha feature hai products page ke liye.
+
+Tumhare project me ye professional features me count hoga 😄
+
+✅ Pagination kya karega?
+
+Abhi:
+
+saare products ek saath show ho rahe hai
+
+Pagination ke baad:
+
+5 ya 10 products per page show honge
+
+Example:
+
+1 2 3 4 Next
+✅ JSON Server me Pagination
+
+Tum easily use kar sakti ho:
+
+?_page=1&_limit=5
+
+Example:
+
+fetch("http://localhost:3000/products?_page=1&_limit=5")
+✅ Features Add Kar Sakti Ho
+Basic
+
+✔ Next Button
+✔ Previous Button
+✔ Page Numbers
+
+Advanced
+
+✔ Search + Pagination
+✔ Filter + Pagination
+✔ Sort + Pagination
+
+✅ Example Logic
+let page = 1
+
+async function getData(){
+
+    let data = await fetch(
+        `http://localhost:3000/products?_page=${page}&_limit=5`
+    )
+
+    let actualData = await data.json()
+
+    mapData(actualData)
+}
+✅ Next Button
+nextBtn.addEventListener("click",function(){
+
+    page++
+
+    getData()
+
+})
+✅ Previous Button
+prevBtn.addEventListener("click",function(){
+
+    if(page > 1){
+
+        page--
+
+        getData()
+
+    }
+
+})
+✅ HTML
+<div id="Pagination">
+
+    <button id="prevBtn">Prev</button>
+
+    <span id="pageNo">1</span>
+
+    <button id="nextBtn">Next</button>
+
+</div>
+✅ CSS
+#Pagination{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    margin-top:20px;
+}
+
+#Pagination button{
+    padding:10px 20px;
+    border:none;
+    background:#2563eb;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+✅ VERY IMPORTANT
+
+JSON Server supports:
+
+_page
+_limit
+_sort
+_order
+
+NOT:
+
+_per_page
+✅ PROFESSIONAL FLOW
+Products
+↓
+Search
+↓
+Filter
+↓
+Sort
+↓
+Pagination
+
+Ye sab add kiya to project ka level bahut acha lagega 👍

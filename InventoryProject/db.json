@@ -1,0 +1,189 @@
+{
+  "products": [
+    {
+      "name": "Keyboard",
+      "brand": "Ubuy",
+      "category": "electronics",
+      "price": 550,
+      "quality": "1",
+      "image": "https://m.media-amazon.com/images/I/71+p3Hx03dL._AC_SL1500_.jpg",
+      "description": "Keyboards are classified by their form factor, key switch technology, and specific use case. Choosing the right one depends heavily on whether you are gaming, writing for long hours, or setting up a clean office space. ",
+      "status": "In Stock",
+      "id": "yDJGr5v8G8Y"
+    },
+    {
+      "name": "Redmi note 9",
+      "brand": "Redmi",
+      "category": "Mobile",
+      "price": 45000,
+      "quality": "4",
+      "image": "https://m.media-amazon.com/images/I/51Qfyn4vOjL.jpg",
+      "description": "Redmi is a highly popular sub-brand owned by the Chinese electronics giant Xiaomi, famous for delivering feature-packed smartphones, ecosystem accessories, and smart devices at aggressive, value-for-money prices",
+      "status": "Low Stock",
+      "id": "Oss-9f3Cihk"
+    },
+    {
+      "name": "samsung note 9",
+      "brand": "Samsang",
+      "category": "Mobile",
+      "price": 38000,
+      "quality": "3",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRfqYsA3cXHqq-dyrLPloQd2joiZ94zhqX-w&s",
+      "description": "Redmi is a highly popular sub-brand owned by the Chinese electronics giant Xiaomi, famous for delivering feature-packed smartphones, ecosystem accessories, and smart devices at aggressive, value-for-money prices",
+      "status": "Low Stock",
+      "id": "EiwnIDhupnE"
+    },
+    {
+      "name": "Bluetooth Headphones",
+      "brand": "Zebronics",
+      "category": "Accesories",
+      "price": 750,
+      "quality": "6",
+      "image": "https://m.media-amazon.com/images/I/61RahTQtAqL._AC_UF1000,1000_QL80_.jpg",
+      "description": "The Sony WH-1000XM6 is the overall best wireless over-ear headphone tested, leading the market with near-magical active noise cancellation (ANC), a travel-friendly foldable design, and 31+ hours of battery life. ",
+      "status": "In Stock",
+      "id": "YcnKt5FI4L0"
+    },
+    {
+      "name": "Boat Speaker",
+      "brand": "Zebronics",
+      "category": "Accesories",
+      "price": 2000,
+      "quantity": 5,
+      "status": "Out Of Stock",
+      "image": "data:image/jpeg;base64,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",
+      "description": "A telephone converts sound, typically and most efficiently the human voice, into electronic signals that are transmitted via cables and other communication channels to another telephone which reproduces the sound to the receiving user. The term is derived from Ancient Greek: τῆλε, romanized: tēle, lit.",
+      "id": "tp_g3P-1x0M"
+    },
+    {
+      "name": "Printer",
+      "brand": "Canon",
+      "category": "Accesories",
+      "price": 1200,
+      "quantity": 1,
+      "status": "In Stock",
+      "image": "https://images.jdmagicbox.com/quickquotes/images_main/canon-mg3670-multi-function-color-inkjet-printer-black-11959150-2uxri.jpg",
+      "description": "printer",
+      "id": "MMwbC-kOKTQ"
+    },
+    {
+      "name": "64GB ultra pendrive",
+      "brand": "Sundisk",
+      "category": "Accesories",
+      "price": 719,
+      "quantity": 1,
+      "status": "In Stock",
+      "image": "https://www.bbassets.com/media/uploads/p/l/40326431_1-sandisk-64gb-ultra-flair-flash-drive-usb-30-metal.jpg",
+      "description": "pendive",
+      "id": "_YCYWySKmIA"
+    },
+    {
+      "name": "Display Pen",
+      "brand": "Zebronics",
+      "category": "Accesories",
+      "price": 3700,
+      "quantity": 1,
+      "status": "In Stock",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn44g3_Zp0M86ng-mOK5t5YkAI4AHIVX2bGg&s",
+      "description": "\n\ntechbloggingfool.com\nXP-Pen Artist 15.6 drawing monitor ...\nRelated searches\n\nmontex pen\n\nsmart board pen price\n\nold montex pen\nXPPen Artist 16 2nd Gen Drawing Display ...\n\nXPPen India\nXPPen Artist 16 2nd Gen Drawing Display | XPPen Black\nIbizz 21 Inch Interactive Pen Monitor ...\n\nIndiaMART\nIbizz 21 Inch Interactive Pen Monitor ...\nMONTEX MONITOR GLIDER INK PEN 1X10 – AL ...\n\nAL NAHAR STATIONERY · In stock\nMONTEX MONITOR GLIDER INK PEN 1X10 – AL ...\nInfrared Screen Pen ...\n\nAmazon.in\nInfrared Screen Pen ...\nRubberized Grip Gel Pens (monitor ...\n\nTradeindia\nRubberized Grip Gel Pens (monitor ...\nMontex Monitor Ball Pen Price Starting ...\n\nJustdial\nMontex Monitor Ball Pen Price Starting ...\nStylus Pen ...\n\nHP\nStylus Pen ...\n2K 144hz Touch Gaming Monitor ...\n\nMagedok\n2K 144hz Touch Gaming Monitor ...\nMONTEX MONITOR – BLUE COLOR SILVER CLIP ...\n\npenhouse.in · Out of stock\nMONTEX MONITOR – BLUE COLOR SILVER CLIP ...\nDrawing Monitor Pen ...\n\nUbuy India\nDrawing Monitor Pen ...\nBest Budget Pen Displays | Tom Antos Films\n\nTom Antos Films\nBest Budget Pen Displays | Tom Antos Films\nHUION Kamvas 13 Black Graphic Drawing ...\n\nIndiaMART\nHUION Kamvas 13 Black Graphic Drawing ...\nXP-Pen Artist 12 review: A Lovely small ...\n\nMedium\nXP-Pen Artist 12 review: A Lovely small ...\nWacom Cintiq Pro 24 Pen Display – 4K ...\n\nComputerspace\nWacom Cintiq Pro 24 Creative Pen Display Refurbished, Style Tablet, 24\", Interface USB C, Platform Mac Windows, 8192\nMagedok 18.4 Inch Gaming Monitor 4K ...\n\nMagedok\nMagedok 18.4 Inch Gaming Monitor 4K ...\nTouch Stylus Pen for PCAP & IR Screens ...\n\nElo Touch\nTouch Stylus Pen for PCAP & IR Screens ...\nactive stylus pen 15.6 inch 4K ...\n\nShenzhen Samsony Technology Co., Limited\nactive stylus pen 15.6 inch 4K ...\nTouch Screen Monitor Stylus Pens\n\nTouch Screens Inc.\nTouch Screen Monitor Stylus Pens\nTouchscreen Monitor with Stylus Pen ...\n\nYouTube\nTouchscreen Monitor with Stylus Pen ...\nXcellon WTP-10 Windows 8 Touch Pen ...\n\nXcellon\nXcellon WTP-10 Windows 8 Touch Pen ...\nRICOH Monitor Stylus Pen Type 1 | RICOH\n\nricoh.com\nRICOH Monitor Stylus Pen Type 1 | RICOH\nClarity Active Stylus Pen\n\nALOGIC IND\nClarity Active Stylus Pen\nGadget Watch: Pen makes old monitors ...\n\nSan Diego Union-Tribune\nGadget Watch: Pen makes old monitors ...\nWacom One 13 touch Pen Display – Design ...\n\nDesign Info\nWacom One 13 Touch Creative Graphic Pen Display Tablet\nRelated searches\n\nscreen touch pen\n\nipad tablet pen\n\nsmart board pen price in india\nViewSonic India | ViewBoards, Monitors ...\n\nViewSonic\nViewSonic India | ViewBoards, Monitors ...\nAmazon.in: Buy XP-Pen Artist 15.6 Inch ...\n\nAmazon.in\nAmazon.in: Buy XP-Pen Artist 15.6 Inch ...\n16% OFF on Huion Rechargeable Stylus ...\n\nPaisaWapas.com\n16% OFF on Huion Rechargeable Stylus ...\nScreen Stylus Touch Pen ...\n\nFlipkart · In stock\nScreen Stylus Touch Pen ...\nM&G Office Stationery Retractable Gel ...\n\nSHANGHAI M&G STATIONERY INC.\nM&G Office Stationery Retractable Gel ...\nXP-Pen Artist 22 Pro Display Monitor ...\n\nMedium\nXP-Pen Artist 22 Pro Display Monitor ...\nDrawing Pen Display Graphics Monitor ...\n\nJustdial\nDrawing Pen Display Graphics Monitor ...\nCalibrate a Monitor for Color Accuracy ...\n\nXP-Pen\nCalibrate a Monitor for Color Accuracy ...\nDell C5518QT Interactive Touch Monitor ...\n\nNewegg\nDell C5518QT Interactive Touch Monitor ...\nWacom One 13 touch Pen Display – Design ...\n\nDesign Info\nWacom One 13 Touch Creative Graphic Pen Display Tablet\nDrawing Monitor Pen Display ...\n\niBhejo\nDrawing Monitor Pen Display ...\nTukzer Universal Stylus Pen (Black)\n\nOrami\nTukzer Universal Stylus Pen (Black)\nXP-PEN Graphic Tablet Artist 13.3 Pro ...\n\nUbuy\nXP-PEN Graphic Tablet Artist 13.3 Pro ...\nDigital pH Meter Price Portable Pen ...\n\nlaboratorydeal\nDigital pH Meter Price Portable Pen ...\nTouch Pen ...\n\nLaptop Mag\nTouch Pen ...\nHUION Drawing Monitor KAMVAS Pro 13 Pen ...\n\nIndiaMART\nHUION Drawing Monitor KAMVAS Pro 13 Pen ...\nExpresii - Blog - Expresii 寫意\n\nExpresii - Blog - Expresii 寫意\nExpresii - Blog - Expresii 寫意\nParblo Coast16 15.6\" Graphic Pen ...\n\nTradeindia\nParblo Coast16 15.6\" Graphic Pen ...\nMonitoring Pen | Handheld Devices\n\nHandheld Devices - Photon Systems Instruments\nMonitoring Pen | Handheld Devices\nXPPen Artist 13.3 Pro V2 Graphics ...\n\nAliExpress\nXPPen Artist 13.3 Pro V2 Graphics ...\nReview: Xencelabs Pen Display 24 ...\n\npostPerspective\nReview: Xencelabs Pen Display 24 ...\nPen Tablet vs. Pen Display for Digital ...\n\nAstropad\nPen Tablet vs. Pen Display for Digital ...\nElectrical Tester Pen Screwdriver 220V ...\n\nlaboratorydeal\nElectrical Tester Pen Screwdriver 220V ...\nOLED Pen Display: Wacom Movink - Wacom\n\nThe Wacom Community\nOLED Pen Display: Wacom Movink - Wacom\nRelated searches\nstylus pen\n\nandroid touch pen\n\ntouch screen pen for mobile\nPen Mark from Your Computer Monitor ...\n\nBetter HouseKeeper\nPen Mark from Your Computer Monitor ...\nHUION Kamvas Pro 22 2022 Pen Tablet ...\n\nAlitools\nHUION Kamvas Pro 22 2022 Pen Tablet ...\nPen Stylus for all Touchscreen Devices ...\n\nTargus\nPen Stylus for all Touchscreen Devices ...\nThe best pen display tablets - DEVELOP3D\n\ndevelop3d\nThe best pen display tablets - DEVELOP3D\ninteractive display pen | TPY24 | BenQ ...\n\nBenQ\ninteractive display pen | TPY24 | BenQ ...\nHUION GT-191 V2 19.5 Inch Pen Display ...\n\nindiafreestuff\nHUION GT-191 V2 19.5 Inch Pen Display ...\nGaming Monitor Support MPP Stylus Pen ...\n\nMagedok\nGaming Monitor Support MPP Stylus Pen ...\nBuy in India Newline Stylus for Q ...\n\nTanotis\nBuy in India Newline Stylus for Q ...\nDrawing Monitor Pen Display ...\n\niBhejo\nDrawing Monitor Pen Display ...\nBuy Computer Drawing Pen Customizable ...\n\nAlibaba.com\nBuy Computer Drawing Pen Customizable ...\nMonitor Honeycomb Pen Holder by norm ...\n\nPrintables.com\nMonitor Honeycomb Pen Holder by norm ...\nGAOMON PD1561 15.6 Inch IPS HD Screen ...\n\nManuals.plus\nGAOMON PD1561 15.6 Inch IPS HD Screen ...\nStylus (computing) - Wikipedia\n\nWikipedia\nStylus (computing) - Wikipedia\nHow to Use Tablet as Monitor for PC ...\n\nXP-Pen\nHow to Use Tablet as Monitor for PC ...\ninteractive display pen | TPY24 | BenQ ...\n\nBenQ\ninteractive display pen | TPY24 | BenQ ...\nHigh Precision Display Tablet in 2026 ...\n\nIndia Webcomm Solutions\nHigh Precision Display Tablet in 2026 ...\nInsupen Pro Green (Only Pen) | Diabetes ...\n\n1mg\nInsupen Pro Green (Only Pen) | Diabetes ...\nThe Wacom Cintiq Pro 27 is Both a Pen ...\n\nPetaPixel\nThe Wacom Cintiq Pro 27 is Both a Pen ...\nComputer Screen With A Pen ...\n\nMediaPeanut\nComputer Screen With A Pen ...\nUogic X1 Pro Surface Pen - Stylus Pen ...\n\nConcept Kart\nUogic X1 Pro Surface Pen - Stylus Pen | Precision & Comfort\nHuion Kamvas 20 Digital Pen Tablet ...\n\nAlitools\nHuion Kamvas 20 Digital Pen Tablet ...\nUnder monitor pen and pencil holder ...\n\nMakerWorld\nUnder monitor pen and pencil holder ...\nTypes of Light Pen | Light Pen\n\nEasyConcept\nTypes of Light Pen | Light Pen\nWacom One DTC141 : Pen Display\n\nWacom\nWacom One DTC141 : Pen Display\nRelated searches\n\nmontex ball pen 5 rupees\n\nstylus pencil\n\nstylus pen for android\nBuy Humapen Ergo 2 Blue Pen Humapen ...\n\nBigBasket\nBuy Humapen Ergo 2 Blue Pen Humapen ...\nThe best pen display tablets - DEVELOP3D\n\ndevelop3d\nThe best pen display tablets - DEVELOP3D\noil-pen ink from LCD monitor ...\n\nReddit\noil-pen ink from LCD monitor ...\nMore results\n\nCeX\n\n\n\n\nXP-Pen Artist 13.3 Pro IPS 13.3\" Graphics Monitor + Pen, C - CeX (IN): -  Buy, Sell, Donate\n\nXP-Pen Artist 13.3 Pro IPS 13.3\" Graphics Monitor + Pen, C - CeX (IN): - Buy, Sell, Donate\nImages may be subject to copyright. Learn more\n\nXencelabs\n\nEdit Image\n\n\n\n\nPen Display 16 Bundle | Xencelabs UK Official Store\n\nPen Display 16 Bundle | Xencelabs UK Official Store",
+      "id": "0JMRxHeujm4"
+    },
+    {
+      "name": "Tablet pen",
+      "brand": "Zebronics",
+      "category": "Accesories",
+      "price": 910,
+      "quantity": 1,
+      "status": "In Stock",
+      "image": "https://astropad.com/wp-content/uploads/2024/01/Deco_mw_tablet_without_screen-1.webp",
+      "description": "Cookers are available in several types depending on your cooking style, kitchen setup, and the dishes you prepare most often. The main categories include traditional stovetop pressure cookers, electric rice cookers, and multi-functional electric cookers.",
+      "id": "wKZBk5kTZm4"
+    },
+    {
+      "name": "Speaker",
+      "brand": "Zebronics",
+      "category": "Accesories",
+      "price": 5000,
+      "quantity": 1,
+      "status": "In Stock",
+      "image": "https://m.media-amazon.com/images/I/81FzSswwCVL.jpg",
+      "description": "Cookers are available in several types depending on your cooking style, kitchen setup, and the dishes you prepare most often. The main categories include traditional stovetop pressure cookers, electric rice cookers, and multi-functional electric cookers.",
+      "id": "yWwzj-wEsKI"
+    }
+  ],
+  "orders": [
+    {
+      "Customer_name": "Krutika Umakant Gadigone",
+      "mobile": "9028080773",
+      "PurchaseProduct": "Mouse",
+      "Ammount": "140",
+      "Address": "Juni basti Matakhedi Khapa,Saoner.",
+      "PStatus": "Paid",
+      "OrderStatus": "Delivered",
+      "id": "xIkOwXNMp9A"
+    },
+    {
+      "Customer_name": "Mira patil",
+      "mobile": "",
+      "PurchaseProduct": "Laptop",
+      "Quantity": "",
+      "Ammount": "",
+      "Address": "nagpur",
+      "PStatus": "Paid",
+      "OrderStatus": "Delivered",
+      "id": "8dTf6U_3G0E"
+    },
+    {
+      "Customer_name": "Akshata Mogre",
+      "mobile": "80802808779",
+      "PurchaseProduct": "Mobile",
+      "Quantity": "2",
+      "Ammount": "57000",
+      "Address": "Chanrdrapur",
+      "PStatus": "Pending",
+      "OrderStatus": "Processing",
+      "id": "aRWFMC8mhns"
+    },
+    {
+      "Customer_name": "Harsh Thakur",
+      "mobile": "90909080773",
+      "PurchaseProduct": "Mouse",
+      "Quantity": "1",
+      "Ammount": "908",
+      "Address": "Butibori",
+      "PStatus": "Pending",
+      "OrderStatus": "Processing",
+      "id": "diSmFPLf5WM"
+    },
+    {
+      "Customer_name": "Krutika Umakant Gadigone",
+      "mobile": "09028080773",
+      "PurchaseProduct": "Laptop",
+      "Quantity": "",
+      "Ammount": "",
+      "Address": "Juni basti Matakhedi Khapa,Saoner.",
+      "PStatus": "Paid",
+      "OrderStatus": "Delivered",
+      "id": "IXJ9LT50UmI"
+    }
+  ],
+  "categories": [
+    {
+      "name": "Mobile",
+      "id": "NNUhHbZ-nkA"
+    },
+    {
+      "name": "Accesories",
+      "id": "HIWVpBcgBvk"
+    },
+    {
+      "name": "Laptop",
+      "id": "6N25upEJClU"
+    },
+    {
+      "name": "Cooker",
+      "id": "-TgUceLCMKU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

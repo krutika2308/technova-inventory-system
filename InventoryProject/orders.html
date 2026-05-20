@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="../Componenets/navbar.css">
+<link rel="stylesheet" href="./orders.css">
+<body>
+    <div id="NavbarContainer"></div>
+
+    <div id="first">
+        <h2 >Customer Order Management</h2>
+        <p>Manage customer orders,update status and payment details</p>
+    </div>
+
+<div id="addFormDiv">
+    <div id="top">
+            <div id="heading">
+        <h2>Add New Order</h2>
+        </div>
+        <div id="SearchDiv">
+            <input type="text" name="" id="Sinp" placeholder="Search products, orders...">
+            <button id="Sbtn">🔍Search</button>
+        </div>
+    </div>
+
+    <form action="" id="OrderForm">
+
+        <div>
+            <label>Customer Name</label>
+            <input type="text" name="CName" placeholder="Enter customer name">
+        </div>
+
+        <div>
+            <label>Mobile Number</label>
+            <input type="number" name="CMobile" placeholder="Enter mobile number">
+        </div>
+
+        <div>
+            <label>Product Purchased</label>
+            <select name="CPurchased">
+                <option>Laptop</option>
+                <option>Mobile</option>
+                <option>Mouse</option>
+                <option>Redmi Note 9</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Quantity Ordered</label>
+            <input type="number" name="CQuantity" placeholder="Enter quantity">
+        </div>
+
+        <div>
+            <label>Total Amount</label>
+            <input type="text" name="CAmmount" placeholder="₹ 0.00">
+        </div>
+
+        <div>
+            <label>Delivery Address</label>
+            <input type="text" name="CAdress" placeholder="Enter delivery address">
+        </div>
+
+        <div>
+            <label>Payment Status</label>
+            <select name="PStatus">
+                <option>Paid</option>
+                <option>Pending</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Order Status</label>
+            <select name="OStatus">
+                <option>Delivered</option>
+                <option>Processing</option>
+                <option>Shipped</option>
+            </select>
+        </div>
+
+        <button id="OrderBtn">Add Order</button>
+
+    </form>
+
+        <div id="ShowOrders">
+            <h1>All Orders</h1>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Customer Name</th>
+                        <th>Mobile Number</th>
+                        <th>Product</th>
+                        <th>Quantity</th>
+                        <th>Total Amount</th>
+                        <th>Delivery Address</th>
+                        <th>Payment Status</th>
+                        <th>Order Status </th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="container">
+                    
+                </tbody>
+            </table>
+        </div>
+    </form>
+</div>
+</body>
+<script type="module" src="./orders.js"></script>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechNova Products</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../Componenets/navbar.css">
+  <link rel="stylesheet" href="./product.css">
+</head>
+<body>
+
+  <div id="NavbarContainer"></div>
+  <div id="Main">
+                                      
+    <div id="TopBar">
+      <div id="SearchDiv">
+        <input type="text" id="SearchInput" placeholder="Search by name, brand, category...">
+        <button id="SearchBtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+      </div>
+      
+    </div>
+    <div id="Heading">
+      <h1>Products</h1>
+      <p id="ProductCount">Loading products...</p>
+    </div>
+
+    <div id="Grid">
+      <div id="LeftCol">
+
+        <!-- ADD / EDIT PRODUCT FORM -->
+        <div class="card" id="FormCard">
+          <h2 id="FormTitle"><i class="fa-solid fa-plus"></i> Add New Product</h2>
+          <form id="ProductForm">
+            <input type="hidden" id="EditId">
+
+            <div>
+              <label>Product Name</label>
+              <input type="text" id="ProdName" placeholder="e.g. iPhone 15 Pro" required>
+            </div>
+            <div>
+              <label>Brand</label>
+              <input type="text" id="ProdBrand" placeholder="e.g. Apple" required>
+            </div>
+            <div>
+              <label>Category</label>
+              <select id="ProductCategory" required></select>
+            </div>
+            <div>
+              <label>Price (₹)</label>
+              <input type="number" id="ProdPrice" placeholder="0" min="0" required>
+            </div>
+            <div>
+              <label>Quantity</label>
+              <input type="number" id="ProdQty" placeholder="0" min="0" required>
+            </div>
+            <div>
+              <label>Availability Status</label>
+              <select id="ProdStatus">
+                <option value="In Stock">In Stock</option>
+                <option value="Low Stock">Low Stock</option>
+                <option value="Out Of Stock">Out Of Stock</option>
+              </select>
+            </div>
+            <div class="full-width">
+              <label>Image URL</label>
+              <input type="text" id="ProdImage" placeholder="https://...">
+            </div>
+            <div class="full-width">
+              <label>Description</label>
+              <textarea id="ProdDesc" placeholder="Short product description..."></textarea>
+            </div>
+
+            <div class="form-actions full-width">
+              <button type="submit" id="SubmitBtn">
+                <i class="fa-solid fa-plus"></i> Add Product
+              </button>
+              <button type="button" id="CancelEditBtn" style="display:none;">
+                <i class="fa-solid fa-xmark"></i> Cancel
+              </button>
+            </div>
+          </form>
+        </div>
+<!-- --------------------------------------------------------------------------------------------------------------- -->
+        <div class="card" id="FilterBar">
+          <div id="FilterRow">
+            <div class="filter-group">
+              <label>Category</label>
+              <select id="FilterCategory">
+                <option value="">All Categories</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label>Price Range</label>
+              <select id="FilterPrice">
+                <option value="">All Prices</option>
+                <option value="0-5000">₹0 – ₹5,000</option>
+                <option value="5000-20000">₹5,000 – ₹20,000</option>
+                <option value="20000-999999">₹20,000+</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label>Stock Status</label>
+              <select id="FilterStatus">
+                <option value="">All Status</option>
+                <option value="In Stock">In Stock</option>
+                <option value="Low Stock">Low Stock</option>
+                <option value="Out Of Stock">Out Of Stock</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label>Brand</label>
+              <select id="FilterBrand">
+                <option value="">All Brands</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label>Sort By</label>
+              <select id="SortBy">
+                <option value="">Default</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name: A → Z</option>
+                <option value="name-desc">Name: Z → A</option>
+                <option value="qty-desc">Highest Stock First</option>
+                <option value="new">Newly Added</option>
+              </select>
+            </div>
+            
+          </div>
+          <button id="ClearFilters" class="clear-btn">
+            <i class="fa-solid fa-rotate-left"></i> Clear Filters
+          </button>
+        </div>
+
+        <div id="CardView">
+          <div id="ProductCards"></div>
+        </div>
+
+        <div id="TableView" style="display:none;">
+          <div class="card" id="ProductTable">
+            <h2>All Products</h2>
+            <div id="TableWrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Image</th>
+                    <th>Name</th>
+                    <th>Brand</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="ProductTbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div id="PaginationContainer">
+          <div id="PaginationInfo"></div>
+          <div id="PaginationBtns"></div>
+        </div>
+      </div>
+
+      <div id="RightCol">
+
+        <div class="card" id="CategoryBox">
+          <h2><i class="fa-solid fa-tags"></i> Manage Categories</h2>
+          <form id="categoryForm">
+            <input type="text" placeholder="Enter new category..." id="categoryInput" required>
+            <button type="submit"><i class="fa-solid fa-plus"></i> Add Category</button>
+          </form>
+          <div id="CategoryList"></div>
+        </div>
+
+        <div class="card" id="StockSummary">
+          <h2><i class="fa-solid fa-chart-pie"></i> Stock Summary</h2>
+          <div id="StockStats">
+            <div class="stat-item">
+              <span class="stat-label">Total Products</span>
+              <span class="stat-val" id="StatTotal">0</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">In Stock</span>
+              <span class="stat-val instock" id="StatInStock">0</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Low Stock</span>
+              <span class="stat-val lowstock" id="StatLow">0</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Out of Stock</span>
+              <span class="stat-val outstock" id="StatOut">0</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div id="ModalOverlay" style="display:none;">
+    <div id="Modal">
+      <div id="ModalIcon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+      <h3>Delete Product?</h3>
+      <p>This action cannot be undone. The product will be permanently removed.</p>
+      <div id="ModalBtns">
+        <button id="ModalCancel">Cancel</button>
+        <button id="ModalConfirm">Yes, Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="Toast"></div>
+
+  <script type="module" src="./product.js"></script>
+</body>
+</html>

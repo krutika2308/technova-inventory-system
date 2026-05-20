@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova Dashboard</title>
+    <link rel="stylesheet" href="./techNova.css">
+    <link rel="stylesheet" href="../Componenets/navbar.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <nav>
+        <div id="NavbarDiv">
+            <div id="Navheader">
+                <div id="LogoDiv">
+                    <img src="./logo.png" alt="">
+                </div>
+
+                <div id="NavLinks">
+                    <a href="./TechNova.html">Dashboard</a>
+
+                    <a href="./products.html">Products</a>
+
+                    <a href="./orders.html">Orders</a>
+                </div>
+                <div id="AdminProfile">
+                    <i class="fa-solid fa-user"></i>
+                    <span>Admin</span>
+                </div>
+
+            </div>
+
+            <div id="NavFooter">
+                <div id="text">Smart Inventory & Order Management System</div>
+
+                <div id="SearchDiv">
+                    <select name="" id="Stype">
+                        <option value="name">Name</option>
+                        <option value="brand">Brand</option>
+                        <option value="category">Category</option>
+                    </select>
+                    <input type="text" name="" id="Sinp" placeholder="Search products, orders...">
+                    <button id="Sbtn">🔍Search</button>
+                </div>
+
+               <div id="FilterDiv">
+    <select id="stockFilter">
+        <option value="">Stock</option>
+        <option value="In Stock">In Stock</option>
+        <option value="Low Stock">Low Stock</option>
+        <option value="Out of Stock">Out of Stock</option>
+    </select>
+</div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="TableSection">
+
+                <div id="TableTop">
+
+                    <h2>Products</h2>
+
+                    <div id="FilterDiv">
+
+                        <select id="sortCategory">
+                            <option>Category</option>
+                            <option value="Mobile">Mobile</option>
+                            <option value="Laptop">Laptop</option>
+                            <option value="Accessories">Accessories</option>
+                        </select>
+
+                        <select id="sortPrice">
+                            <option >Sort By</option>
+                            <option value="price">Price Low-High</option>
+                            <option value="+price">Price High-Low</option>
+                        </select>
+
+                    </div>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Image</th>
+                            <th>Name</th>
+                            <th>Brand</th>
+                            <th>Category</th>
+                            <th>Price</th>
+                            <th>Stock</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="container">
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="FormSection">
+                <form id="getProduct">
+                    <h2>Add Product</h2>
+                    <input type="text" placeholder="Product Name" id="PName">
+
+                    <input type="text" placeholder="Brand" id="PBrand">
+
+                    <input type="text" placeholder="Category" id="PCategory">
+
+                    <input type="number" placeholder="Price" id="PPrice">
+
+                    <input type="number" placeholder="Quantity" id="PQuality">
+
+                    <input type="text" placeholder="Image URL" id="Pimage">
+
+                    <textarea placeholder="Description"
+                    id="Pdescription"></textarea>
+
+                    <select id="PStatus">
+                        <option>In Stock</option>
+                        <option>Low Stock</option>
+                        <option>Out of Stock</option>
+                    </select>
+
+                    <button>Add Product</button>
+
+                </form>
+
+                <form id="updateUserForm">
+
+                    <h2>Update Product</h2>
+                    <input type="text"placeholder="Enter Product ID" id="userId">
+                    <button type="button" onclick="getUserIdDetails()">Get Product</button>
+                    <input type="text" placeholder="Product Name" name="PName">
+                    <input type="text" placeholder="Brand" name="PBrand">
+                    <input type="text" placeholder="Category" name="PCategory">
+                    <input type="number" placeholder="Price" name="PPrice">
+                    <input type="number" placeholder="Quantity" name="PQuality">
+                    <input type="text" placeholder="Image URL" name="Pimage">
+                    <textarea placeholder="Description" name="Pdescription"></textarea>
+                    <select name="PStatus">
+                        <option>In Stock</option>
+                        <option>Low Stock</option>
+                        <option>Out of Stock</option>
+                    </select>
+
+                    <button>Update Product</button>
+
+                </form>
+
+                <div id="DeleteBox">
+                    <h2>Delete Product</h2>
+                    <input type="text" placeholder="Enter Product ID" id="delId">
+
+                    <button id="delBtn">Delete Product</button>
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+<script src="./script.js"></script>
+</html>
+
+
+

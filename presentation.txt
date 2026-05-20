@@ -1,0 +1,67 @@
+Good Morning Everyone,
+
+My project name is “Smart Inventory & Order Management System”.
+This project is developed for TechNova Store, an electronics retail company.
+
+The main objective of this project is to manage inventory, products, and customer orders efficiently using a web-based system instead of manual spreadsheets.
+
+Earlier, employees were managing records manually, which created problems like duplicate records, stock mismatch, delayed order processing, and difficulty tracking products.
+
+To solve these problems, I developed this system using HTML, CSS, JavaScript, JSON Server as backend, and Fetch API for API handling.
+
+The project mainly focuses on the Admin Dashboard side.
+
+This project contains 3 major modules:
+
+1. Dashboard
+2. Products
+3. Orders
+
+First, in the Dashboard module, admin can monitor total products, total orders, revenue, stock details, and pending deliveries. This helps in quick business analysis and inventory tracking.
+
+Next is the Product Management module.
+
+Here admin can perform complete CRUD operations.
+Admin can:
+
+* Add Products
+* View Products
+* Update Products
+* Delete Products
+
+Each product contains product name, brand, category, price, quantity, image, description, and stock status.
+
+Products are displayed dynamically using data from JSON Server.
+
+Real-time Search functionality is implemented, where products can be searched using product name, brand, and category.
+
+Dynamic Filtering is also implemented using category, brand, price range, and stock status.
+
+Sorting functionality is available for price low to high, price high to low, product name A-Z, and highest stock first.
+
+Pagination is implemented to efficiently manage large datasets with page numbers, active page highlight, and dynamic data rendering.
+
+Pagination also works correctly with filtering and sorting.
+
+Next is the Order Management module.
+
+Employees can add orders, update order status, manage delivery details, and track payment status.
+
+For backend operations, JSON Server is used with db.json containing products, orders, and categories.
+
+The project uses API methods like:
+
+* GET → Fetch Data
+* POST → Add Data
+* PUT → Update Data
+* DELETE → Remove Data
+
+Some challenges I faced were managing pagination with filtering, dynamic rendering, CRUD operations, and UI consistency.
+
+I solved these problems using reusable functions, event listeners, and modular JavaScript structure.
+
+Future improvements for this project include authentication system, role-based access, employee login panel, charts and reports, and real database integration.
+
+In conclusion, this project successfully improves inventory tracking, product management, order handling, and admin productivity.
+
+Thank You.
